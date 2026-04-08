@@ -11,6 +11,7 @@ if status is-interactive
     alias clear 'reset ; commandline -f repaint'
     alias lg "git log --oneline"
     alias venv "source .venv/bin/activate.fish"
+    alias penv "eval (poetry env activate)"
     alias v nvim
     alias co "code ."
     alias c "clang -Wall -Wextra -std=c99 -fsanitize=address -g -pedantic"
