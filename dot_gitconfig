@@ -37,3 +37,4 @@
 	ss = status -s
 	ca = commit -am
 	cm = commit -m
+	ammend = commit --amend --no-edit
