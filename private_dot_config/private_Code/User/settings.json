@@ -137,7 +137,6 @@
     "C_Cpp.inlayHints.referenceOperator.enabled": true,
     "C_Cpp.clang_format_fallbackStyle": "LLVM",
     "C_Cpp.formatting": "clangFormat",
-    "C_Cpp.intelliSenseUpdateDelay": 500,
     "C_Cpp.inlayHints.parameterNames.hideLeadingUnderscores": false,
     "editor.quickSuggestions": {
         "comments": "inline",
@@ -150,7 +149,6 @@
     "codesnap.showLineNumbers": false,
     "pdf-preview.default.cursor": "hand",
     "C_Cpp.autocompleteAddParentheses": true,
-    "C_Cpp.inlayHints.autoDeclarationTypes.showOnLeft": true,
     "C_Cpp.inlayHints.autoDeclarationTypes.enabled": true,
     "zenMode.hideStatusBar": false,
     "codesnap.containerPadding": "0",
@@ -178,7 +176,7 @@
     "window.density.editorTabHeight": "compact",
     "zenMode.centerLayout": false,
     "zenMode.restore": false,
-    "python.analysis.typeCheckingMode": "off",
+    "python.analysis.typeCheckingMode": "standard",
     "files.trimTrailingWhitespace": true,
     "[markdown]": {
         "files.trimTrailingWhitespace": false
@@ -186,7 +184,6 @@
     "[plaintext]": {
         "files.trimTrailingWhitespace": false
     },
-    "python.analysis.completeFunctionParens": true,
     "markdown.preview.fontFamily": "'JetBrains Mono',-apple-system, BlinkMacSystemFont, 'Segoe WPC', 'Segoe UI', system-ui, 'Ubuntu', 'Droid Sans', sans-serif",
     "chat.commandCenter.enabled": false,
     "terminal.integrated.wordSeparators": " ()[]{}',\"`─‘’“”|_",
@@ -207,5 +204,11 @@
     "diffEditor.hideUnchangedRegions.enabled": true,
     "chat.editing.confirmEditRequestRemoval": false,
     "editor.selectionClipboard": false,
+    "workbench.list.smoothScrolling": true,
+    "scrollFaster.scrollByLines": 5,
     "workbench.activityBar.location": "hidden",
+    "clangd.checkUpdates": true,
+    "C_Cpp.inlayHints.parameterNames.enabled": true,
+    "C_Cpp.inlayHints.autoDeclarationTypes.showOnLeft": true,
+    "C_Cpp.suggestSnippets": false,
 }
