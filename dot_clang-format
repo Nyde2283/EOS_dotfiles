@@ -5,7 +5,7 @@ BasedOnStyle: Google
 IndentWidth: 4
 ColumnLimit: 110
 
-# AlignConsecutiveAssignments: Consecutive
+AlignConsecutiveAssignments: Consecutive
 AlignConsecutiveDeclarations: Consecutive
 
 # Alignement des arguments des fontions

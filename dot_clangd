@@ -1,2 +1,6 @@
 InlayHints:
   Designators: No
+
+Completion:
+  HeaderInsertion: None
+  
