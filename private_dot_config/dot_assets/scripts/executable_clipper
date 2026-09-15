@@ -1,6 +1,7 @@
 #!/bin/bash
-text=$(cliphist list | tofi -c ~/.config/tofi/conf | cliphist decode | tee >(wl-copy))
+text=$(cliphist list | tofi -c ~/.config/tofi/conf)
 if [ "$text" != "" ]; then
+    text=$(cliphist decode $text | tee >(wl-copy))
     active_window=$(hyprctl -j activewindow)
     window_title=$(echo "$active_window" | jq -r '.title')
     if [[ "$window_title" =~ ^v($| .*) ]]; then
