@@ -132,7 +132,9 @@
     ],
     "files.associations": {
         ".clang-format": "yaml",
-        ".clangd": "yaml"
+        ".clangd": "yaml",
+        "*.c": "c",
+        "*.h": "c"
     },
     "C_Cpp.inlayHints.referenceOperator.enabled": true,
     "C_Cpp.clang_format_fallbackStyle": "LLVM",
@@ -154,7 +156,6 @@
     "codesnap.containerPadding": "0",
     "editor.cursorBlinking": "smooth",
     "diffEditor.codeLens": true,
-    "diffEditor.ignoreTrimWhitespace": false,
     "files.eol": "\n",
     "terminal.integrated.cursorBlinking": true,
     "terminal.integrated.cursorStyle": "line",
@@ -176,7 +177,7 @@
     "window.density.editorTabHeight": "compact",
     "zenMode.centerLayout": false,
     "zenMode.restore": false,
-    "python.analysis.typeCheckingMode": "standard",
+    "python.analysis.typeCheckingMode": "basic",
     "files.trimTrailingWhitespace": true,
     "[markdown]": {
         "files.trimTrailingWhitespace": false
@@ -184,18 +185,17 @@
     "[plaintext]": {
         "files.trimTrailingWhitespace": false
     },
+    "[rust]": {
+        "editor.defaultFormatter": "rust-lang.rust-analyzer",
+        "editor.formatOnSave": true
+    },
     "markdown.preview.fontFamily": "'JetBrains Mono',-apple-system, BlinkMacSystemFont, 'Segoe WPC', 'Segoe UI', system-ui, 'Ubuntu', 'Droid Sans', sans-serif",
     "chat.commandCenter.enabled": false,
     "terminal.integrated.wordSeparators": " ()[]{}',\"`─‘’“”|_",
     "editor.wordSeparators": "`~!@#$%^&*()-=+[{]}\\|;:'\",.<>/?_",
-    "window.menuBarVisibility": "hidden",
     "files.trimFinalNewlines": true,
-    "editor.minimap.enabled": false,
     "window.customMenuBarAltFocus": false,
-    "github.copilot.enable": {
-        "*": false
-    },
-    "workbench.colorTheme": "Dracula Theme",
+    "workbench.colorTheme": "GitHub Dark Colorblind (Beta)",
     "gitTreeCompare.showCheckboxes": true,
     "diffEditor.hideUnchangedRegions.contextLineCount": 5,
     "git.blame.editorDecoration.enabled": true,
@@ -206,9 +206,42 @@
     "editor.selectionClipboard": false,
     "workbench.list.smoothScrolling": true,
     "scrollFaster.scrollByLines": 5,
-    "workbench.activityBar.location": "hidden",
     "clangd.checkUpdates": true,
-    "C_Cpp.inlayHints.parameterNames.enabled": true,
     "C_Cpp.inlayHints.autoDeclarationTypes.showOnLeft": true,
     "C_Cpp.suggestSnippets": false,
+    "workbench.editor.revealIfOpen": true,
+    "github.copilot.enable": {
+        "*": true,
+        "plaintext": false,
+        "markdown": false,
+        "scminput": false,
+        "python": false,
+        "rust": false,
+        "typst": false,
+        "json": false,
+        "c": false,
+    },
+    "terminal.external.linuxExec": "kitty",
+    "workbench.editor.useModal": "off",
+    "extensions.allowOpenInModalEditor": true,
+    "terminal.integrated.stickyScroll.enabled": false,
+    "editor.inlayHints.enabled": "on",
+    "git.detectWorktrees": true,
+    "scm.repositories.selectionMode": "single",
+    "window.menuBarVisibility": "toggle",
+    "git-graph.commitDetailsView.location": "Docked to Bottom",
+    "diffEditor.ignoreTrimWhitespace": true,
+    "todo-tree.ripgrep.ripgrep": "/usr/bin/rg",
+    "vscode-pets.petColor": "magical",
+    "vscode-pets.petSize": "medium",
+    "vscode-pets.theme": "forest",
+    "Lua.workspace.library": [
+        "/usr/share/hypr/stubs"
+    ],
+    "Lua.diagnostics.globals": [
+        "hl"
+    ],
+    "discord.detailsDebugging": "Debugging a {total_lines} lines file",
+    "discord.detailsEditing": "Editing a {total_lines} lines file",
+    "workbench.activityBar.location": "hidden",
 }

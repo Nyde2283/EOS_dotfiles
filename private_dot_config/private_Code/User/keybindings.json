@@ -218,11 +218,61 @@
 		"when": "terminalFocus"
 	},
 	{
-		"key": "ctrl+alt+g",
+		"key": "alt+g",
 		"command": "git-graph.view"
 	},
 	{
 		"key": "ctrl+shift+g",
 		"command": "-editor.action.announceCursorPosition"
+	},
+	{
+		"key": "ctrl+[Period]",
+		"command": "-breadcrumbs.focus",
+		"when": "breadcrumbsPossible && breadcrumbsVisible"
+	},
+	{
+		"key": "ctrl+[Period]",
+		"command": "clangd.inlayHints.toggle"
+	},
+	{
+		"key": "ctrl+alt+g",
+		"command": "git-graph.fetch"
+	},
+	{
+		"key": "ctrl+=",
+		"command": "editor.action.fontZoomIn"
+	},
+	{
+		"key": "ctrl+shift+=",
+		"command": "-workbench.action.zoomIn"
+	},
+	{
+		"key": "ctrl+=",
+		"command": "-workbench.action.zoomIn"
+	},
+	{
+		"key": "ctrl+6",
+		"command": "editor.action.fontZoomOut"
+	},
+	{
+		"key": "ctrl+numpad_subtract",
+		"command": "-workbench.action.zoomOut"
+	},
+	{
+		"key": "ctrl+6",
+		"command": "-workbench.action.zoomOut"
+	},
+	{
+		"key": "ctrl+0",
+		"command": "editor.action.fontZoomReset"
+	},
+	{
+		"key": "ctrl+numpad_subtract",
+		"command": "workbench.action.zoomOut"
+	},
+	{
+		"key": "ctrl+shift+a",
+		"command": "-workbench.action.openAgentsWindow",
+		"when": "config.chat.agent.enabled && !accessibilityModeEnabled && !chatSetupDisabledInWorkspace && !chatSetupHidden && !isAuxiliaryWindow && !isSessionsWindow"
 	}
 ]
