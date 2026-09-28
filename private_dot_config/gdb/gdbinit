@@ -1,0 +1,4 @@
+set debuginfod enabled on
+lay src
+focus cmd
+refresh
