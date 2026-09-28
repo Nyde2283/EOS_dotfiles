@@ -1,0 +1,30 @@
+export HYPRCURSOR_SIZE=24
+export ELECTRON_OZONE_PLATFORM_HINT=auto
+
+# NVIDIA Specific
+export GBM_BACKEND=nvidia-drm
+# export __GLX_VENDOR_LIBRARY_NAME=nvidia
+# export LIBVA_DRIVER_NAME=nvidia
+
+# QT Variables
+# export QT_QPA_PLATFORMTHEME=qt6ct
+export QT_WAYLAND_DISABLE_WINDOWDECORATION=1
+export QT_AUTO_SCREEN_SCALE_FACTOR=1
+export QT_ENABLE_HIGHDPI_SCALING=1
+
+# Toolkit Backend Variables
+export GTK_BACKEND=wayland,w11,*
+export QT_QPA_PLATFORM="wayland;xcb"
+export SDL_VIDEODRIVER=wayland
+export CLUTTER_BACKEND=wayland
+export XDG_SCREENSHOTS_DIR=$HOME/Pictures/Screenshots
+
+# XDG Specifications
+export XDG_CURRENT_DESKTOP=Hyprland
+export XDG_SESSION_TYPE=wayland
+export XDG_SESSION_DESKTOP=Hyprland
+export XDG_MENU_PREFIX="arch- kbuildsycoca6"
+
+# unscale XWayland
+export GDK_SCALE=2
+export XCURSOR_SIZE=24
