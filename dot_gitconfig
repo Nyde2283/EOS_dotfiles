@@ -38,5 +38,8 @@
 	ca = commit -am
 	cm = commit -m
 	ammend = commit --amend --no-edit
+	wta = worktree add
+	wtr = worktree remove
+	wtl = worktree list
 [push]
 	autoSetupRemote = true
