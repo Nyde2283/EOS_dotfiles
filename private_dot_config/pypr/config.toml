@@ -1,14 +1,20 @@
 [pyprland]
 plugins = [
-    "scratchpads"
+    "scratchpads",
+    "magnify",
 ]
+
+[scratchpads.base]
+unfocus = "hide"
+hysteresis = 0.2
+hide_delay = 0.1
 
 [scratchpads.term]
 animation = "fromTop"
 command = "kitty --class kitty-dropterm"
 class = "kitty-dropterm"
 size = "75% 60%"
-unfocus = "hide"
+use = "base"
 
 [scratchpads.volume]
 animation = "fromRight"
@@ -16,14 +22,14 @@ command = "pavucontrol -t 3"
 class = "org.pulseaudio.pavucontrol"
 lazy = true
 size = "40% 90%"
-unfocus = "hide"
 close_on_hide = true
-hide_delay = 0.2
+use = "base"
 
-[scratchpads.spotify]
-animation = "fromTop"
-command = "spotify"
-class = "spotify"
-size = "90% 85%"
-unfocus = "hide"
-lazy = true
+# [scratchpads.spotify]
+# animation = "fromTop"
+# command = "spotify"
+# class = "Spotify"
+# size = "90% 85%"
+# unfocus = "hide"
+# lazy = true
+# use = "base"
