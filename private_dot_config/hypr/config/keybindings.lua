@@ -50,7 +50,7 @@ hl.bind("SUPER + code:90", hl.dsp.exec_cmd("pypr-client zoom 1"))
 
 hl.bind("ALT + Tab", hl.dsp.exec_cmd(noctalia_ipc_call .. "window-switcher"))
 hl.bind("SUPER + B", hl.dsp.exec_cmd(noctalia_ipc_call .. "bar-toggle"))
-hl.bind("SUPER + Super_L", hl.dsp.exec_cmd(noctalia_ipc_call .. "panel-toggle control-center"))
+hl.bind("Super_L", hl.dsp.exec_cmd(noctalia_ipc_call .. "panel-toggle control-center"), { release = true })
 hl.bind("SUPER + L", hl.dsp.exec_cmd(noctalia_ipc_call .. "session lock"))
 hl.bind("SUPER + Escape", hl.dsp.exec_cmd(noctalia_ipc_call .. "panel-toggle session"))
 hl.bind("SUPER + V", hl.dsp.exec_cmd(noctalia_ipc_call .. "panel-toggle clipboard"))
