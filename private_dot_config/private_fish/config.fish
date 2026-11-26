@@ -9,7 +9,7 @@ if status is-interactive
     alias lsp "eza -l --all"
     alias cz chezmoi
     alias clear 'reset ; commandline -f repaint'
-    alias lg "git log --oneline"
+    alias lg "git log --oneline --graph"
     alias venv "source .venv/bin/activate.fish"
     alias penv "eval (poetry env activate)"
     alias v nvim

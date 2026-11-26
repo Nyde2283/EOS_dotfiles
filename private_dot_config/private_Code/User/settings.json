@@ -134,7 +134,8 @@
         ".clang-format": "yaml",
         ".clangd": "yaml",
         "*.c": "c",
-        "*.h": "c"
+        "*.h": "c",
+        "*.lalrpop": "lalrpop"
     },
     "C_Cpp.inlayHints.referenceOperator.enabled": true,
     "C_Cpp.clang_format_fallbackStyle": "LLVM",
@@ -211,12 +212,11 @@
     "C_Cpp.suggestSnippets": false,
     "workbench.editor.revealIfOpen": true,
     "github.copilot.enable": {
-        "*": true,
+        "*": false,
         "plaintext": false,
         "markdown": false,
         "scminput": false,
         "python": false,
-        "rust": false,
         "typst": false,
         "json": false,
         "c": false,
@@ -230,7 +230,7 @@
     "scm.repositories.selectionMode": "single",
     "window.menuBarVisibility": "toggle",
     "git-graph.commitDetailsView.location": "Docked to Bottom",
-    "diffEditor.ignoreTrimWhitespace": true,
+    "diffEditor.ignoreTrimWhitespace": false,
     "todo-tree.ripgrep.ripgrep": "/usr/bin/rg",
     "vscode-pets.petColor": "magical",
     "vscode-pets.petSize": "medium",
@@ -243,5 +243,31 @@
     ],
     "discord.detailsDebugging": "Debugging a {total_lines} lines file",
     "discord.detailsEditing": "Editing a {total_lines} lines file",
+    "gitTreeCompare.diffMode": "merge",
+    "errorLens.enabledDiagnosticLevels": [
+        "warning",
+        "info",
+        "hint",
+        "error"
+    ],
+    "errorLens.replaceLinebreaksSymbol": " ⏎ ",
+    "errorLens.messageBackgroundMode": "message",
+    "errorLens.fontSize": "-1px",
+    "errorLens.border": [
+        "",
+        "",
+        "",
+        ""
+    ],
+    "errorLens.messageTemplate": "$severity $message",
+    "errorLens.severityText": [
+        "■",
+        "■",
+        "■",
+        "■",
+    ],
+    "files.autoSaveDelay": 500,
+    "rust-analyzer.check.command": "clippy",
+    "rust-analyzer.testExplorer": true,
     "workbench.activityBar.location": "hidden",
 }
